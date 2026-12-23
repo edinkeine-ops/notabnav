@@ -1,12 +1,11 @@
 {
   "required": true,
-  "minVersion": "0.8",
   "package": "com.nicely.notabnav.client.mixin",
   "compatibilityLevel": "JAVA_25",
- "client": [
-  "ScreenMixin",
-  "AbstractContainerScreenMixin"
-]
+  "client": [
+    "ScreenMixin",
+    "AbstractContainerScreenMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
